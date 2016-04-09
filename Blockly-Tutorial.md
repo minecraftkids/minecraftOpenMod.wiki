@@ -1,1 +1,1 @@
-Welcome to the minecraftOpenMod wiki!
+Blockly

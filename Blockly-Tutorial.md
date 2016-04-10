@@ -1,4 +1,4 @@
-### Start the modified Minecraft client
+### Install and start the modified Minecraft client
 * Download 1.8.8.mod.zip on the [release page](../releases)
 * Unzip to the Minecraft's versions directory. On Windows OS it is at: %appData%/.minecraft/versions
 ![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcInstall.JPG)

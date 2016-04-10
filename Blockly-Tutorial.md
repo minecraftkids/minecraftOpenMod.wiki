@@ -1,5 +1,10 @@
-### Install the modified Minecraft client
+### Start the modified Minecraft client
 * Download 1.8.8.mod.zip on the [release page](../releases)
 * Unzip to the Minecraft's versions directory. On Windows OS it is at: %appData%/.minecraft/versions
-* Launch Minecraft and create a profile using version 1.8.8.mod, and start the game with the profile.
+* Launch Minecraft and create a profile using version 1.8.8.mod, and start the game with the profile
 
+### start source code editor
+* If Minecraft client is running, use Esc key to pause the game:
+
+* Download sourceEditor.zip on the [release page](../releases)
+* Unzip the content and open the mod/index.html file in any browser.

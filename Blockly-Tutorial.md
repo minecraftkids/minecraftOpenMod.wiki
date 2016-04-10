@@ -8,18 +8,18 @@
 * If Minecraft client is running, use Esc key to pause the game:
 ![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcPaulsed.jpg)
 * Download sourceEditor.zip on the [release page](../releases)
-* Unzip the content and open the mod/index.html file in any browser:
-
+* Unzip the content and open the mod/index.html file in any browser. You will see the Brockly UI:
+![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/blockClean.JPG)
 * Drag the following five elements onto the canvas:
-
+![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/blocklyInitializeCmd.JPG)![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/blocklyExecuteOnce.JPG)![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/blocklyTextString.JPG)![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/blocklyEmptyList.JPG)![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/blocklyJumpOnce.JPG)
 * Construct the following Blockly logic on the canvas:
-
+![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/jumpOnceComplete.JPG)
 * The complete command contains two blocks, first one initialize the command name to "jumpOnce" and set the argument lengths to an empty list which means the command has no argument
 * Now to install the command, click on the "Install command" button:
-
+![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/blocklyInstallCmd.JPG)
 * Switch to the Minecraft client and notice the background chat message:
-
+![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcCommandLoaded.JPG)
 * To run the command, type "/.jumpOnce" on the chat line:
-
+![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcCmdInput.JPG)
 * You can use "/" and up arrow to repeat the command several times. You will notice each time you run the command, the player jumps once. 
 * Congratulation you completed your first command!

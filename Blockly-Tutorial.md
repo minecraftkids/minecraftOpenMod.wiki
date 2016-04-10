@@ -5,6 +5,6 @@
 
 ### start source code editor
 * If Minecraft client is running, use Esc key to pause the game:
-[rrr](../master/doc/tutorial/mcPaulsed.jpg)
+![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcPaulsed.jpg)
 * Download sourceEditor.zip on the [release page](../releases)
 * Unzip the content and open the mod/index.html file in any browser.

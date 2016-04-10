@@ -21,5 +21,5 @@
 
 * To run the command, type "/.jumpOnce" on the chat line:
 
-* You can use "/" and up arrow to repeat the command several times. You will notice each time you run the command, the player jumped once. 
+* You can use "/" and up arrow to repeat the command several times. You will notice each time you run the command, the player jumps once. 
 * Congratulation you completed your first command!

@@ -1,5 +1,5 @@
 ### Install and start the modified Minecraft client
-See [Readme page](../)
+See [Readme page](../#Installation)
 
 ### Create a simple command in source code editor
 * If Minecraft client is running, use Esc key to pause the game:

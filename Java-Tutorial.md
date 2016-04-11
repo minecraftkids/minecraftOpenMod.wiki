@@ -1,5 +1,5 @@
 ### Setup IDE
-You can use any Java IDE for this project. There is no third party dependencies other side of JRE. 
+You can use any Java IDE for this project. There is no third party dependencies out side of JRE. 
 If you are interested in using the popular [Eclipse](https://eclipse.org/)/[Gradle](http://gradle.org/) setup:
 * [Install Gradle Plugin](https://github.com/eclipse/buildship/blob/master/docs/user/Installation.md)
 * Clone the [current repo](https://github.com/minecraftkids/minecraftOpenMod)

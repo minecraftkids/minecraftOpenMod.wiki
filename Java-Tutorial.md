@@ -1,13 +1,3 @@
-### Install and start the modified Minecraft client
-* Install the latest version of [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). This is required to load custom Java commands and optionally setup IDE
-* Download 1.8.8.mod.zip on the [release page](../releases)
-* Unzip to the Minecraft's versions directory. On Windows OS it is at: %appData%/.minecraft/versions
-![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcInstall.JPG)
-* Launch Minecraft and create a profile using version 1.8.8.mod. Make sure to point the Java Executable to the installed JDK javaw(.exe):
-![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcModProfile.JPG)
-* start the game with the profile:
-![](https://raw.githubusercontent.com/minecraftkids/minecraftOpenMod/master/doc/tutorial/mcLaunchMod.JPG)
-
 ### Setup IDE
 You can use any Java IDE for this project. There is no third party dependencies out side of JRE. 
 If you are interested in using the popular [Eclipse](https://eclipse.org/)/[Gradle](http://gradle.org/) setup:
@@ -16,3 +6,8 @@ If you are interested in using the popular [Eclipse](https://eclipse.org/)/[Grad
 * Import the cloned repo as a Gradle project
 
 ### Create and install your own command
+
+#### Java Quick Start
+Study the existing sample commands. Each command is implemented by a class in com.logiccity.minecraft.api.command package. It must implement either [CommandInterface](http://minecraftkids.github.io/minecraftOpenMod/com/logiccity/minecraft/api/CommandInterface.html) or [ModCommandInterface](http://minecraftkids.github.io/minecraftOpenMod/com/logiccity/minecraft/api/ModCommandInterface.html). The main interfaces to Minecraft code are [GameInfo](http://minecraftkids.github.io/minecraftOpenMod/com/logiccity/minecraft/api/GameInfo.html) and [GameControl](http://minecraftkids.github.io/minecraftOpenMod/com/logiccity/minecraft/api/GameControl.html)
+
+After implementing your own command, please see [Java tutorial](wiki/Java-Tutorial) to load it into the game. 
